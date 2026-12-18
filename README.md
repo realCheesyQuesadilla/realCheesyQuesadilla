@@ -68,19 +68,6 @@ motto:     "there is no patch for curiosity"
 
 <br/>
 
-## `~$ cat connect.sh`
-
-<div align="center">
-
-<!-- Swap the # in each href for your real profile link -->
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00ff41&labelColor=000000" /></a>
-<a href="#"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=00ff41&labelColor=000000" /></a>
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=protonmail&logoColor=00ff41&labelColor=000000" /></a>
-
-</div>
-
-<br/>
-
 <div align="center">
 
 ```
